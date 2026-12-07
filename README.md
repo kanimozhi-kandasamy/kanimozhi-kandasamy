@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Kanimozhi Kandasamy 👋
 
-<!--
-**kanimozhi-kandasamy/kanimozhi-kandasamy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master of Data Analytics student at the University of Niagara Falls Canada, with a Computer Science engineering background. I am building practical analytics projects using public data to turn information into clear dashboards and insights.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Based in Toronto, Ontario
+- Expected graduation: October 2027
+- Seeking a Data Analytics Internship for April-June 2027
+- Interested in business intelligence, data visualization, operations analytics, and data storytelling
+
+## Technical Skills
+
+- **Data & Programming:** Python, SQL, Jupyter Notebook
+- **Business Intelligence:** Power BI, Tableau, Excel
+- **Data Preparation:** Power Query, DAX, data cleaning and transformation
+- **Workflow:** Git, GitHub, Microsoft Office 365
+
+## Featured Project
+
+### Toronto DineSafe Restaurant Inspection Dashboard
+
+Interactive Power BI dashboard analyzing Toronto restaurant inspection outcomes, food-safety infractions, and risk trends using City of Toronto open data.
+
+[View the project repository](https://github.com/kanimozhi-kandasamy/toronto-dinesafe-inspection-dashboard)
+
+## Currently Building
+
+I am expanding my analytics portfolio through projects in dashboarding, SQL, Python, predictive analytics, and operations analytics.
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/kanimozhi-kandasamy-aa7b51305/) | [GitHub](https://github.com/kanimozhi-kandasamy)
