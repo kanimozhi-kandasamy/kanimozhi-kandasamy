@@ -29,6 +29,12 @@ Interactive Power BI dashboard analyzing Toronto restaurant inspection outcomes,
 - Identified monthly sales trends, international market performance, top customers, and RFM customer segments.
 - [View project](https://github.com/kanimozhi-kandasamy/retail-sales-customer-analysis-sql)
 
+### 3. Customer Churn Prediction
+- Built and compared Logistic Regression and Random Forest models using Python and scikit-learn.
+- Selected Logistic Regression for retention use: 79.7% recall and 0.835 ROC-AUC.
+- Identified month-to-month contracts, fiber-optic service, and electronic checks as high-churn segments.
+- [View project](https://github.com/kanimozhi-kandasamy/customer-churn-prediction)
+
 ## Currently Building
 
 I am expanding my analytics portfolio through projects in dashboarding, SQL, Python, predictive analytics, and operations analytics.
