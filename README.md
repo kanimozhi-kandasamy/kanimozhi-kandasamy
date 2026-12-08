@@ -33,6 +33,6 @@ Interactive Power BI dashboard analyzing Toronto restaurant inspection outcomes,
 
 I am expanding my analytics portfolio through projects in dashboarding, SQL, Python, predictive analytics, and operations analytics.
 
-## Connect With Me
+## Connect With Me 
 
 [LinkedIn](https://www.linkedin.com/in/kanimozhi-kandasamy-aa7b51305/) | [GitHub](https://github.com/kanimozhi-kandasamy)
