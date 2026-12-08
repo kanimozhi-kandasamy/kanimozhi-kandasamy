@@ -24,6 +24,11 @@ Interactive Power BI dashboard analyzing Toronto restaurant inspection outcomes,
 
 [View the project repository](https://github.com/kanimozhi-kandasamy/toronto-dinesafe-inspection-dashboard)
 
+### 2. Retail Sales and Customer Analysis Using SQL
+- Used Python, Pandas, SQLite SQL, Matplotlib, and Seaborn to analyze 397,884 completed online retail transactions.
+- Identified monthly sales trends, international market performance, top customers, and RFM customer segments.
+- [View project](https://github.com/kanimozhi-kandasamy/retail-sales-customer-analysis-sql)
+
 ## Currently Building
 
 I am expanding my analytics portfolio through projects in dashboarding, SQL, Python, predictive analytics, and operations analytics.
