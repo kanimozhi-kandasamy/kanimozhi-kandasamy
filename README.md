@@ -18,7 +18,7 @@ Master of Data Analytics student at the University of Niagara Falls Canada, with
 
 ## Featured Project
 
-### Toronto DineSafe Restaurant Inspection Dashboard
+### 1. Toronto DineSafe Restaurant Inspection Dashboard
 
 Interactive Power BI dashboard analyzing Toronto restaurant inspection outcomes, food-safety infractions, and risk trends using City of Toronto open data.
 
@@ -35,6 +35,10 @@ Interactive Power BI dashboard analyzing Toronto restaurant inspection outcomes,
 - Identified month-to-month contracts, fiber-optic service, and electronic checks as high-churn segments.
 - [View project](https://github.com/kanimozhi-kandasamy/customer-churn-prediction)
 
+### 4. Tableau Sales & Profit Dashboard
+- [View project](https://github.com/kanimozhi-kandasamy/tableau-sales-profit-dashboard)
+- Built an interactive Tableau dashboard to analyse sales trends, product-category performance, sub-category profitability, and state-level sales and profit.
+- Tools: Tableau, dashboard design, interactive filters, business intelligence.
 ## Currently Building
 
 I am expanding my analytics portfolio through projects in dashboarding, SQL, Python, predictive analytics, and operations analytics.
